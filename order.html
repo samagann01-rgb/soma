@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Оформите заказ в мастерской SOMA: реставрация обуви, сумок и одежды. Выберите услугу, приложите фото и оставьте контакты.">
+  <meta name="theme-color" content="#742132">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Оформить заказ — SOMA</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <div class="topbar"><div class="container topbar__inner"><div class="topbar__group"><span>Ошская область · ул. Отуз-Адыр</span><span>Пн–Сб 10:00–20:00</span></div><div class="topbar__group"><a href="tel:+70551174101">0551 17 41 01</a><a href="mailto:hello@soma-atelier.ru">hello@soma-atelier.ru</a></div></div></div>
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="SOMA — на главную"><span class="logo__mark">SOMA</span><span class="logo__sub">мастерская<br>реставрации</span></a>
+      <nav class="nav" id="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="services.html">Услуги мастерской</a><a href="works.html">До и после</a><a href="price.html">Прайс-лист</a><a href="order.html" class="active">Оформить заказ</a></nav>
+      <div class="header__actions"><a class="header__phone" href="tel:+70551174101">0551 17 41 01</a><a class="btn" href="order.html">Оформить заказ <span aria-hidden="true">↗</span></a><button class="menu-toggle" data-menu-toggle aria-label="Открыть меню" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button></div>
+    </div>
+  </header>
+  <div class="mobile-menu"><a href="tel:+70551174101">0551 17 41 01</a></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div><p class="eyebrow">Оформление заказа</p><h1>Начнём с малого:<br><em>пары фотографий</em></h1><p class="lead">Расскажите о вещи и задаче. Мастер изучит детали, уточнит объём работ и свяжется с вами в течение рабочего дня.</p></div>
+        <div class="page-hero__media"><img src="assets/images/design.jpg" alt="Подготовка лекала в ателье"><span class="page-hero__crumb">Заполнение займёт 2 минуты</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container order-layout">
+        <form class="order-form" id="order-form" novalidate>
+          <div class="form-progress" aria-label="Этапы оформления">
+            <div class="form-progress__item active" data-progress="1"><span class="form-progress__num">01</span><span>Услуга</span></div>
+            <div class="form-progress__item" data-progress="2"><span class="form-progress__num">02</span><span>Контакты</span></div>
+          </div>
+
+          <div class="form-step" data-step="1">
+            <h3>Что нужно восстановить?</h3>
+            <p>Выберите категорию и услугу. Точную стоимость согласуем после осмотра.</p>
+            <div class="category-cards" role="radiogroup" aria-label="Категория вещи">
+              <label class="category-card"><input type="radio" name="category" value="shoes" checked><strong>Обувь</strong><span>ботинки, туфли, сапоги</span></label>
+              <label class="category-card"><input type="radio" name="category" value="bags"><strong>Сумки</strong><span>сумки, ремни, аксессуары</span></label>
+              <label class="category-card"><input type="radio" name="category" value="clothes"><strong>Одежда</strong><span>куртки, брюки, пошив</span></label>
+            </div>
+            <div class="form-grid">
+              <div class="field field--full"><label for="service">Услуга <span>*</span></label><select id="service" name="service" required><option value="">Выберите услугу</option><option value="Набойка" data-price="900">Кожаная набойка — от 900 ₽</option><option value="Замена каблука" data-price="1500">Замена каблука — от 1 500 ₽</option><option value="Прошивка" data-price="2400">Прошивка — от 2 400 ₽</option><option value="Окрашивание" data-price="4500">Полная реставрация цвета — от 4 500 ₽</option><option value="Чистка" data-price="1600">Глубокая чистка — от 1 600 ₽</option></select><span class="field-error" data-error-for="service">Выберите услугу</span></div>
+              <div class="field"><label for="quantity">Количество вещей</label><div class="quantity"><button type="button" data-quantity="-1" aria-label="Уменьшить количество">−</button><input id="quantity" name="quantity" type="number" min="1" max="20" value="1" inputmode="numeric"><button type="button" data-quantity="1" aria-label="Увеличить количество">+</button></div></div>
+              <div class="field"><label for="deadline">Желаемый срок</label><select id="deadline" name="deadline"><option value="Стандартный">Стандартный — 5–7 дней</option><option value="Срочный">Срочный — 1–3 дня</option><option value="Обсудить">Обсудить с мастером</option></select></div>
+            </div>
+            <div class="form-actions"><span></span><button class="btn" type="button" data-next>Продолжить <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+          </div>
+
+          <div class="form-step" data-step="2" hidden>
+            <h3>Как с вами связаться?</h3>
+            <p>Оставьте контакты и, если есть, фотографии вещи.</p>
+            <div class="form-grid">
+              <div class="field"><label for="name">Ваше имя <span>*</span></label><input id="name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required><span class="field-error" data-error-for="name">Укажите имя</span></div>
+              <div class="field"><label for="phone">Телефон <span>*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (999) 000-00-00" required><span class="field-error" data-error-for="phone">Введите корректный телефон</span></div>
+              <div class="field"><label for="contact-method">Предпочтительный контакт</label><select id="contact-method" name="contactMethod"><option value="Телефон">Телефон</option><option value="Telegram">Telegram</option><option value="WhatsApp">WhatsApp</option></select></div>
+              <div class="field"><label for="visit-date">Дата визита</label><input id="visit-date" name="visitDate" type="date"></div>
+              <div class="field field--full"><label for="comment">О вещи и задаче</label><textarea id="comment" name="comment" placeholder="Материал, что случилось, какие пожелания…"></textarea></div>
+              <div class="field field--full"><label class="upload" for="photo"><span class="upload__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V4m-4 4 4-4 4 4M5 15v5h14v-5" stroke="currentColor" stroke-width="1.4"/></svg></span><span><strong id="upload-label">Прикрепить фото вещи</strong><span>JPG, PNG или WEBP · до 10 МБ</span></span><input id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label></div>
+              <div class="field field--full"><label class="checkbox"><input id="consent" name="consent" type="checkbox" required><span>Согласен на обработку персональных данных и принимаю политику конфиденциальности.</span></label><span class="field-error" data-error-for="consent">Нужно подтвердить согласие</span></div>
+            </div>
+            <div class="form-actions"><button class="btn btn--ghost" type="button" data-back>← Назад</button><button class="btn" type="submit">Отправить в WhatsApp <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+          </div>
+        </form>
+
+        <aside class="order-summary">
+          <p class="order-summary__eyebrow">Ваш заказ</p><h3>Предварительная смета</h3>
+          <div class="summary-row"><span>Категория</span><strong data-summary-category>Обувь</strong></div>
+          <div class="summary-row"><span>Услуга</span><strong data-summary-service>—</strong></div>
+          <div class="summary-row"><span>Количество</span><strong data-summary-quantity>1 вещь</strong></div>
+          <div class="summary-row"><span>Срок</span><strong data-summary-deadline>Стандартный</strong></div>
+          <div class="summary-total"><span>Ориентировочно</span><strong data-summary-total>— ₽</strong></div>
+          <p class="summary-note">Это предварительная стоимость. Итоговая смета зависит от состояния вещи и будет согласована до начала работ.</p>
+        </aside>
+
+        <div class="order-success" id="order-success" role="status" aria-live="polite">
+          <div class="order-success__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <p class="eyebrow" style="justify-content:center">Заявка подготовлена</p>
+          <h2>Спасибо, <span data-success-name>друг</span>!</h2>
+          <p>WhatsApp откроется автоматически с готовым сообщением и деталями заказа. Если этого не произошло, нажмите кнопку ниже.</p>
+          <span class="order-success__number" data-order-number>Заявка № SOMA-0000</span><br>
+          <a class="btn" data-whatsapp-link href="https://wa.me/77055174101" target="_blank" rel="noopener noreferrer">Продолжить в WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="container contact-strip">
+        <div class="contact-card"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-3 2a15 15 0 0 0 5 5l2-3 5 2v4c0 1-1 2-2 2C10 21 3 14 3 6c0-1 1-2 2-2Z" stroke="currentColor" stroke-width="1.4"/></svg><div><strong>Позвонить</strong><a href="tel:+70551174101">0551 17 41 01</a></div></div>
+        <div class="contact-card"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v14H4V5Z" stroke="currentColor" stroke-width="1.4"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.4"/></svg><div><strong>Написать в WhatsApp</strong><a href="https://wa.me/77055174101" target="_blank" rel="noopener noreferrer">0551 17 41 01</a></div></div>
+        <div class="contact-card"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12Z" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.4"/></svg><div><strong>Привезти вещь</strong><span>Ошская область, ул. Отуз-Адыр</span></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer__grid"><div><a class="logo" href="index.html"><span class="logo__mark">SOMA</span><span class="logo__sub">мастерская<br>реставрации</span></a><p class="footer__about">Возвращаем любимым вещам форму, фактуру и право на новую главу.</p></div><div><h4>Навигация</h4><div class="footer__links"><a href="services.html">Услуги мастерской</a><a href="works.html">До и после</a><a href="price.html">Прайс-лист</a><a href="order.html">Оформить заказ</a></div></div><div><h4>Мастерская</h4><div class="footer__links"><span>Ошская область, ул. Отуз-Адыр</span><span>Пн–Сб: 10:00–20:00</span><span>Вс: по записи</span><a href="tel:+70551174101">0551 17 41 01</a></div></div><div><h4>Будем на связи</h4><div class="footer__contact"><a href="mailto:hello@soma-atelier.ru">hello@soma-atelier.ru</a><span>Фото вещи и пару слов о задаче — этого достаточно для начала.</span><span>Instagram · @samagan.nn</span><div class="footer__socials"><a href="order.html" aria-label="Написать в Telegram">TG</a><a href="https://wa.me/77055174101" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp">WA</a><a href="https://www.instagram.com/samagan.nn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @samagan.nn">IG</a></div></div></div></div><div class="footer__bottom"><span>© 2026 SOMA. Мастерская реставрации и пошива.</span><span>Сделано внимательно к деталям.</span></div></div></footer>
+</body>
+</html>

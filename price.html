@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Прайс-лист мастерской SOMA: цены на реставрацию обуви, сумок и одежды. Честная смета и гарантия на все работы.">
+  <meta name="theme-color" content="#742132">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Прайс-лист — SOMA</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <div class="topbar"><div class="container topbar__inner"><div class="topbar__group"><span>Ошская область · ул. Отуз-Адыр</span><span>Пн–Сб 10:00–20:00</span></div><div class="topbar__group"><a href="tel:+70551174101">0551 17 41 01</a><a href="mailto:hello@soma-atelier.ru">hello@soma-atelier.ru</a></div></div></div>
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="SOMA — на главную"><span class="logo__mark">SOMA</span><span class="logo__sub">мастерская<br>реставрации</span></a>
+      <nav class="nav" id="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="services.html">Услуги мастерской</a><a href="works.html">До и после</a><a href="price.html" class="active">Прайс-лист</a><a href="order.html">Оформить заказ</a></nav>
+      <div class="header__actions"><a class="header__phone" href="tel:+70551174101">0551 17 41 01</a><a class="btn" href="order.html">Оформить заказ <span aria-hidden="true">↗</span></a><button class="menu-toggle" data-menu-toggle aria-label="Открыть меню" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button></div>
+    </div>
+  </header>
+  <div class="mobile-menu"><a href="tel:+70551174101">0551 17 41 01</a></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div><p class="eyebrow">Прайс-лист</p><h1>Честная цена.<br><em>Без сюрпризов.</em></h1><p class="lead">Базовые стоимости основных работ. Точную смету мастер составит после осмотра вещи — и согласует её с вами до начала реставрации.</p></div>
+        <div class="page-hero__media"><img src="assets/images/jacket.jpg" alt="Кожаная куртка в мастерской"><span class="page-hero__crumb">Актуально с 29 ноября 2026</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container price-layout">
+        <div>
+          <div class="price-tabs" role="tablist" aria-label="Категории прайс-листа"><button class="price-tab active" data-price-tab="shoes" role="tab" aria-selected="true">Обувь</button><button class="price-tab" data-price-tab="bags" role="tab" aria-selected="false">Сумки</button><button class="price-tab" data-price-tab="clothes" role="tab" aria-selected="false">Одежда</button></div>
+          <table class="price-table" aria-label="Стоимость услуг">
+            <tbody>
+              <tr data-price-category="shoes"><td>01</td><td>Установка кожаной набойки</td><td>за пару · 1 день</td><td>от 900 ₽</td></tr>
+              <tr data-price-category="shoes"><td>02</td><td>Замена каблука</td><td>за пару · 2 дня</td><td>от 1 500 ₽</td></tr>
+              <tr data-price-category="shoes"><td>03</td><td>Прошивка ранта или носочной части</td><td>пара · 2–4 дня</td><td>от 2 400 ₽</td></tr>
+              <tr data-price-category="shoes"><td>04</td><td>Локальное окрашивание</td><td>пара · 1–2 дня</td><td>от 1 800 ₽</td></tr>
+              <tr data-price-category="shoes"><td>05</td><td>Полная реставрация цвета и кожи</td><td>пара · 5–7 дней</td><td>от 4 500 ₽</td></tr>
+              <tr data-price-category="shoes"><td>06</td><td>Замена молнии в обуви</td><td>пара · 3 дня</td><td>от 1 800 ₽</td></tr>
+              <tr data-price-category="shoes"><td>07</td><td>Глубокая чистка замши и текстиля</td><td>пара · 3–4 дня</td><td>от 1 600 ₽</td></tr>
+              <tr data-price-category="bags" hidden><td>01</td><td>Чистка кожаного изделия</td><td>изделие · 2–3 дня</td><td>от 1 500 ₽</td></tr>
+              <tr data-price-category="bags" hidden><td>02</td><td>Восстановление швов</td><td>изделие · 2–4 дня</td><td>от 2 500 ₽</td></tr>
+              <tr data-price-category="bags" hidden><td>03</td><td>Замена ручек или ремня</td><td>изделие · 3–5 дней</td><td>от 3 200 ₽</td></tr>
+              <tr data-price-category="bags" hidden><td>04</td><td>Замена фурнитуры</td><td>элемент · 1–2 дня</td><td>от 800 ₽</td></tr>
+              <tr data-price-category="bags" hidden><td>05</td><td>Реставрация цвета и патины</td><td>изделие · 4–6 дней</td><td>от 4 000 ₽</td></tr>
+              <tr data-price-category="bags" hidden><td>06</td><td>Восстановление подкладки</td><td>изделие · 3–5 дней</td><td>от 2 800 ₽</td></tr>
+              <tr data-price-category="clothes" hidden><td>01</td><td>Укорачивание брюк или рукавов</td><td>изделие · 2 дня</td><td>от 1 200 ₽</td></tr>
+              <tr data-price-category="clothes" hidden><td>02</td><td>Подгонка по фигуре</td><td>изделие · 3–5 дней</td><td>от 2 500 ₽</td></tr>
+              <tr data-price-category="clothes" hidden><td>03</td><td>Замена молнии</td><td>изделие · 2–3 дня</td><td>от 1 800 ₽</td></tr>
+              <tr data-price-category="clothes" hidden><td>04</td><td>Локальный ремонт кожи или ткани</td><td>участок · 1–2 дня</td><td>от 900 ₽</td></tr>
+              <tr data-price-category="clothes" hidden><td>05</td><td>Замена подкладки</td><td>изделие · 4–6 дней</td><td>от 3 500 ₽</td></tr>
+              <tr data-price-category="clothes" hidden><td>06</td><td>Реставрация кожаной куртки</td><td>изделие · 7–14 дней</td><td>от 6 500 ₽</td></tr>
+              <tr data-price-category="clothes" hidden><td>07</td><td>Пошив по индивидуальному лекалу</td><td>изделие · от 14 дней</td><td>от 12 000 ₽</td></tr>
+            </tbody>
+          </table>
+          <div class="price-note"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="M12 10v6M12 7v1" stroke="currentColor" stroke-width="1.4"/></svg><span>В стоимость входят материалы и работа. Сроки зависят от состояния вещи и наличия подходящей фурнитуры. Для сложных проектов рассчитывается индивидуальная смета.</span></div>
+        </div>
+        <aside class="price-aside"><h3>Не уверены,<br>что выбрать?</h3><p>Пришлите фото вещи — мастер бесплатно оценит объём работ и предложит оптимальный план.</p><a class="btn btn--light" href="order.html">Получить оценку <span aria-hidden="true">↗</span></a></aside>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="service-detail-grid">
+          <article class="service-detail reveal"><div class="service-detail__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4 7v5c0 5 8 9 8 9s8-4 8-9V7l-8-4Z" stroke="currentColor" stroke-width="1.4"/><path d="m8 12 3 3 5-6" stroke="currentColor" stroke-width="1.4"/></svg></div><h3>Гарантия 30 дней</h3><ul><li>На все виды работ</li><li>Исправляем наши дефекты бесплатно</li><li>Фиксируем гарантию в договоре</li></ul></article>
+          <article class="service-detail reveal" data-delay="1"><div class="service-detail__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.4"/></svg></div><h3>Соблюдаем сроки</h3><ul><li>Согласуем дату до начала</li><li>Сообщаем о любых изменениях</li><li>Не работаем в ущерб качеству</li></ul></article>
+          <article class="service-detail reveal" data-delay="2"><div class="service-detail__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16v12H4V7Z" stroke="currentColor" stroke-width="1.4"/><path d="M8 7V4h8v3M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.4"/></svg></div><h3>Договор и смета</h3><ul><li>Прозрачный перечень работ</li><li>Стоимость без скрытых доплат</li><li>Оплата после согласования</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta"><div class="container cta__inner reveal"><div><p class="eyebrow eyebrow--light">Начнём с оценки</p><h2>Узнайте стоимость за 15 минут</h2><p>Опишите вещь и приложите фото. Мы свяжемся с вами и уточним детали.</p></div><a class="btn btn--light" href="order.html">Оформить заказ <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a></div></section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer__grid"><div><a class="logo" href="index.html"><span class="logo__mark">SOMA</span><span class="logo__sub">мастерская<br>реставрации</span></a><p class="footer__about">Возвращаем любимым вещам форму, фактуру и право на новую главу.</p></div><div><h4>Навигация</h4><div class="footer__links"><a href="services.html">Услуги мастерской</a><a href="works.html">До и после</a><a href="price.html">Прайс-лист</a><a href="order.html">Оформить заказ</a></div></div><div><h4>Мастерская</h4><div class="footer__links"><span>Ошская область, ул. Отуз-Адыр</span><span>Пн–Сб: 10:00–20:00</span><span>Вс: по записи</span><a href="tel:+70551174101">0551 17 41 01</a></div></div><div><h4>Будем на связи</h4><div class="footer__contact"><a href="mailto:hello@soma-atelier.ru">hello@soma-atelier.ru</a><span>Фото вещи и пару слов о задаче — этого достаточно для начала.</span><span>Instagram · @samagan.nn</span><div class="footer__socials"><a href="order.html" aria-label="Написать в Telegram">TG</a><a href="https://wa.me/77055174101" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp">WA</a><a href="https://www.instagram.com/samagan.nn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @samagan.nn">IG</a></div></div></div></div><div class="footer__bottom"><span>© 2026 SOMA. Мастерская реставрации и пошива.</span><span>Сделано внимательно к деталям.</span></div></div></footer>
+</body>
+</html>
